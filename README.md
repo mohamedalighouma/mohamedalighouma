@@ -1,31 +1,29 @@
-# Mohamed Ali Ghouma
+[![Mohamed Ali Ghouma · Kubernetes, GitOps and AWS · Remote DevOps and platform engineering](https://mohamedalighouma.github.io/assets/profile.png)](https://mohamedalighouma.github.io/en.html)
 
-**DevOps Engineer · Kubernetes, GitOps & AWS**
+**A deployment is green in Argo CD, but checkout is down. Where would you look first?**
 
-[Portfolio](https://mohamedalighouma.github.io/) · [LinkedIn](https://www.linkedin.com/in/mohamed-ali-g/)
+[Try the incident in your browser →](https://mohamedalighouma.github.io/en.html#demo)  ·  [View three work samples](https://mohamedalighouma.github.io/work/)  ·  [Discuss a project on LinkedIn](https://www.linkedin.com/in/mohamed-ali-g/)
 
-I help application teams deploy and troubleshoot services across Kubernetes clusters. On a multi-cluster RKE2 platform running **150+ services**, I work on everything from Helm chart conventions to tracing why a request fails between two services.
+## How I can help your team
 
-## Selected projects
+I’m Mohamed Ali Ghouma, a DevOps engineer based in France. I helped take a Kubernetes platform from one RKE2 cluster to five, supporting **150+ services**. I work remotely in English and French and speak Arabic.
 
-| Project | Where to start |
+| What’s going wrong | What I’ll deliver |
 | --- | --- |
-| [CareerOps AI](https://github.com/mohamedalighouma/careerops-ai) | Follow the [GitHub Actions workflow](https://github.com/mohamedalighouma/careerops-ai/blob/main/.github/workflows/ci.yml) from linting to PostgreSQL migration checks and worker crash recovery. |
-| [Kubernetes networking](https://github.com/mohamedalighouma/zlb) | Trace a request from [NGINX Ingress](https://github.com/mohamedalighouma/zlb/blob/main/zlb-ingress.yaml) through [Service port 8081](https://github.com/mohamedalighouma/zlb/blob/main/svc-zlb.yml) to [container port 444](https://github.com/mohamedalighouma/zlb/blob/main/zlb-deployment.yaml). |
-| [Kubernetes resource management](https://github.com/mohamedalighouma/Kubernetes) | Explore how resource requests affect scheduling and how a namespace quota constrains workloads in this [CKAD guide](https://github.com/mohamedalighouma/Kubernetes/blob/main/ckad_resources_quota_adhd_readme.md). |
-| [Performance testing](https://github.com/mohamedalighouma/Taurus) | Compare the [Taurus configuration](https://github.com/mohamedalighouma/Taurus/blob/master/blazedemo_config.yml) with the [JMeter test plan](https://github.com/mohamedalighouma/Taurus/blob/master/demo.jmx) it runs. |
+| Requests fail even though Pods are healthy | A trace through Ingress, Service routing and Istio, a proposed fix and a request that proves recovery. |
+| A release behaves differently across clusters | Rendered Helm comparisons, versioned environment values and a rollback procedure for Argo CD. |
+| A CI job or database migration keeps failing | A reproducible failure, a pipeline change and a regression test your team can rerun. |
 
-## Platform experience
+## Look at the evidence
 
-| Area | Engineering work |
-| --- | --- |
-| GitOps | Standardize Helm charts and use Argo CD to keep deployments consistent across clusters. |
-| Networking & security | Trace traffic through ingress and Istio, diagnose mTLS failures and troubleshoot Kubernetes RBAC. |
-| Cloud infrastructure | Provision Amazon EKS clusters with Terraform and automate application delivery with Jenkins. |
-| Observability | Use Prometheus metrics, Grafana dashboards and application logs to investigate incidents. |
+- **[RKE2 platform](https://mohamedalighouma.github.io/work/work-samples.pdf#page=1)** · See how I worked with architects to place workloads, standardize Helm charts and document delivery for a five-cluster platform.
+- **[CareerOps AI](https://github.com/mohamedalighouma/careerops-ai)** · Inspect a [passing CI run](https://github.com/mohamedalighouma/careerops-ai/actions/runs/51423659519) and the [worker recovery test](https://github.com/mohamedalighouma/careerops-ai/blob/main/tests/worker_crash.py) for failures on either side of a PostgreSQL commit.
+- **[Beacon](https://mohamedalighouma.github.io/books/#beacon)** · Download a training lab where a read-only agent checks Kubernetes evidence and a human approves a simulated ticket. Start with the offline rules engine, then compare an optional local model.
 
-## A problem I like solving
+## Learn with me
 
-**A deployment is healthy in Argo CD, but clients still get timeouts.** I follow the request from the ingress to the service endpoints, check how the mesh handles TLS and authorization, then compare proxy logs with application metrics. For long-lived WebSocket connections, I also check upgrade headers and idle timeouts.
+[11 free field guides](https://mohamedalighouma.github.io/books/) · [CKAD practice cards](https://mohamedalighouma.github.io/ckad/cards/) · [Resource requests and quotas](https://github.com/mohamedalighouma/Kubernetes/blob/main/ckad_resources_quota_adhd_readme.md)
 
-I work in French and English and speak Arabic. [Connect with me on LinkedIn](https://www.linkedin.com/in/mohamed-ali-g/).
+**Have a remote project in mind?** Send me the symptom, your stack and the result you need. A redacted example is enough to start.
+
+[English portfolio](https://mohamedalighouma.github.io/en.html) · [Portfolio en français](https://mohamedalighouma.github.io/) · [LinkedIn](https://www.linkedin.com/in/mohamed-ali-g/)
