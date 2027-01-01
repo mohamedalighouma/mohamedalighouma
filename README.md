@@ -18,6 +18,7 @@ I’m Mohamed Ali Ghouma, a DevOps engineer based in France. I helped take a Kub
 
 ## Look at the evidence
 
+- **[KubeOps AI](https://github.com/mohamedalighouma/KubeOps-AI)** · Run an offline demo where the model suggests fixing the wrong workload. Then [inspect two Kubernetes recoveries](https://github.com/mohamedalighouma/KubeOps-AI/blob/main/docs/case-study.md) I tested in an isolated lab, each with a single repair attempt and zero restarts on the replacement Pod. [En français](https://github.com/mohamedalighouma/KubeOps-AI/blob/main/docs/fr.md)
 - **[RKE2 platform](https://mohamedalighouma.github.io/work/work-samples.pdf#page=1)** · See how I worked with architects to place workloads, standardize Helm charts and document delivery for a five-cluster platform.
 - **[CareerOps AI](https://github.com/mohamedalighouma/careerops-ai)** · Inspect a [passing CI run](https://github.com/mohamedalighouma/careerops-ai/actions/runs/51423659519) and the [worker recovery test](https://github.com/mohamedalighouma/careerops-ai/blob/main/tests/worker_crash.py) for failures on either side of a PostgreSQL commit.
 - **[Beacon](https://mohamedalighouma.github.io/books/#beacon)** · Download a training lab where a read-only agent checks Kubernetes evidence and a human approves a simulated ticket. Start with the offline rules engine, then compare an optional local model.
